@@ -57,10 +57,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/boris/HDD/projects/cplusplus/openGL/test
+CMAKE_SOURCE_DIR = /home/boris/projects/cplusplus/openGL/test
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/boris/HDD/projects/cplusplus/openGL/test
+CMAKE_BINARY_DIR = /home/boris/projects/cplusplus/openGL/test
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -87,9 +87,9 @@ rebuild_cache/fast: rebuild_cache
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/boris/HDD/projects/cplusplus/openGL/test/CMakeFiles /home/boris/HDD/projects/cplusplus/openGL/test//CMakeFiles/progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/boris/projects/cplusplus/openGL/test/CMakeFiles /home/boris/projects/cplusplus/openGL/test//CMakeFiles/progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/boris/HDD/projects/cplusplus/openGL/test/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/boris/projects/cplusplus/openGL/test/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
@@ -177,6 +177,30 @@ src/main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/MyOpenGLApp.dir/build.make CMakeFiles/MyOpenGLApp.dir/src/main.cpp.s
 .PHONY : src/main.cpp.s
 
+src/terminalGraph.o: src/terminalGraph.cpp.o
+.PHONY : src/terminalGraph.o
+
+# target to build an object file
+src/terminalGraph.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MyOpenGLApp.dir/build.make CMakeFiles/MyOpenGLApp.dir/src/terminalGraph.cpp.o
+.PHONY : src/terminalGraph.cpp.o
+
+src/terminalGraph.i: src/terminalGraph.cpp.i
+.PHONY : src/terminalGraph.i
+
+# target to preprocess a source file
+src/terminalGraph.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MyOpenGLApp.dir/build.make CMakeFiles/MyOpenGLApp.dir/src/terminalGraph.cpp.i
+.PHONY : src/terminalGraph.cpp.i
+
+src/terminalGraph.s: src/terminalGraph.cpp.s
+.PHONY : src/terminalGraph.s
+
+# target to generate assembly for a file
+src/terminalGraph.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MyOpenGLApp.dir/build.make CMakeFiles/MyOpenGLApp.dir/src/terminalGraph.cpp.s
+.PHONY : src/terminalGraph.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -192,6 +216,9 @@ help:
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"
+	@echo "... src/terminalGraph.o"
+	@echo "... src/terminalGraph.i"
+	@echo "... src/terminalGraph.s"
 .PHONY : help
 
 

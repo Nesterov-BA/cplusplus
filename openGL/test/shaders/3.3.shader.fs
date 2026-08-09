@@ -2,10 +2,17 @@
 out vec4 FragColor;
 
 in vec3 ourColor;
+in vec2 texCoord;
 
 uniform float brightness;
+uniform vec3 lightSource;
+
+uniform sampler2D ourTexture;
 
 void main()
 {
-    FragColor = vec4(0.0f,1.0f*brightness,0.0f, 0.5f);
+    float diffuse = max(0, dot(normalize(lightSource), normalize(ourColor)));
+    // FragColor = (diffuse + brightness) / (1 + brightness) * texture(ourTexture, texCoord);
+    FragColor = (diffuse + brightness) / (1 + brightness) * vec4(1, 1, 1, 1);
+    //    FragColor = vec4(ourColor, 1.0);
 }
