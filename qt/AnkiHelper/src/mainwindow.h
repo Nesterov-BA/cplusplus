@@ -26,11 +26,15 @@ public:
 
 private:
   QPushButton *btnQuit;
+  QPushButton *loadBase;
+  QPushButton *highlightWords;
 
   QVBoxLayout *vbox;
   WordsHighlighter *highlighter;
   QWidget *central;
 private slots:
   void onButtonClicked();
+  void onLoadBaseClicked();
+  void onHighlightClicked();
 };
 #endif // MAINWINDOW_H

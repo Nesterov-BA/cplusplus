@@ -23,6 +23,7 @@ public:
 
   void highlightWords();
   void refreshDatabase();
+  void loadDatabase();
 
 private:
   QLabel *highlightedText;
@@ -33,5 +34,7 @@ private:
   // json ankiWords;
   std::string highlight(std::string text, std::string color);
   std::vector<std::string> wordsFound;
+  std::vector<int> intervals;
+  std::vector<long int> foundIds;
 };
 #endif // RTKWIDGET_H

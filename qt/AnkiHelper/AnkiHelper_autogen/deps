@@ -1,64 +1,63 @@
 AnkiHelper_autogen/timestamp: \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/AnkiHelper_autogen/moc_predefs.h \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/CMakeFiles/4.4.0/CMakeCXXCompiler.cmake \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/CMakeFiles/4.4.0/CMakeSystem.cmake \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/CMakeLists.txt \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/httplib.h \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/adl_serializer.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/byte_container_with_subtype.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/abi_macros.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/conversions/from_json.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/conversions/to_chars.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/conversions/to_json.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/exceptions.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/hash.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/input/binary_reader.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/input/input_adapters.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/input/json_sax.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/input/lexer.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/input/parser.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/input/position_t.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/iterators/internal_iterator.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/iterators/iter_impl.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/iterators/iteration_proxy.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/iterators/iterator_traits.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/iterators/json_reverse_iterator.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/iterators/primitive_iterator.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/json_custom_base_class.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/json_pointer.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/json_ref.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/macro_scope.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/macro_unscope.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/meta/call_std/begin.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/meta/call_std/end.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/meta/cpp_future.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/meta/detected.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/meta/identity_tag.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/meta/is_sax.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/meta/std_fs.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/meta/type_traits.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/meta/void_t.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/output/binary_writer.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/output/output_adapters.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/output/serializer.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/string_concat.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/string_escape.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/string_utils.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/value_t.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/json.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/json_fwd.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/ordered_map.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/thirdparty/hedley/hedley.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/thirdparty/hedley/hedley_undef.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/src/ankiconnect.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/src/main.cpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/src/mainwindow.cpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/src/mainwindow.h \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/src/rtkwidget.cpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/src/rtkwidget.h \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/src/vectorHelpers.hpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/src/wordsighlighter.cpp \
-	/home/boris/projects/cplusplus/qt/AnkiHelper/src/wordsighlighter.h \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/AnkiHelper_autogen/moc_predefs.h \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/CMakeFiles/4.4.2/CMakeCXXCompiler.cmake \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/CMakeFiles/4.4.2/CMakeSystem.cmake \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/CMakeLists.txt \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/httplib.h \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/adl_serializer.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/byte_container_with_subtype.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/abi_macros.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/conversions/from_json.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/conversions/to_chars.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/conversions/to_json.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/exceptions.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/hash.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/input/binary_reader.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/input/input_adapters.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/input/json_sax.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/input/lexer.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/input/parser.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/input/position_t.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/iterators/internal_iterator.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/iterators/iter_impl.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/iterators/iteration_proxy.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/iterators/iterator_traits.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/iterators/json_reverse_iterator.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/iterators/primitive_iterator.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/json_custom_base_class.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/json_pointer.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/json_ref.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/macro_scope.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/macro_unscope.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/meta/call_std/begin.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/meta/call_std/end.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/meta/cpp_future.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/meta/detected.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/meta/identity_tag.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/meta/is_sax.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/meta/std_fs.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/meta/type_traits.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/meta/void_t.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/output/binary_writer.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/output/output_adapters.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/output/serializer.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/string_concat.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/string_escape.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/string_utils.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/value_t.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/json.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/json_fwd.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/ordered_map.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/thirdparty/hedley/hedley.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/thirdparty/hedley/hedley_undef.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/src/ankiconnect.hpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/src/main.cpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/src/mainwindow.cpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/src/mainwindow.h \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/src/rtkwidget.cpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/src/rtkwidget.h \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/src/wordsighlighter.cpp \
+	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/src/wordsighlighter.h \
 	/usr/include/alloca.h \
 	/usr/include/arpa/inet.h \
 	/usr/include/arpa/nameser.h \
@@ -349,7 +348,6 @@ AnkiHelper_autogen/timestamp: \
 	/usr/include/c++/16/cassert \
 	/usr/include/c++/16/cctype \
 	/usr/include/c++/16/cerrno \
-	/usr/include/c++/16/cfloat \
 	/usr/include/c++/16/chrono \
 	/usr/include/c++/16/climits \
 	/usr/include/c++/16/clocale \
@@ -457,188 +455,6 @@ AnkiHelper_autogen/timestamp: \
 	/usr/include/fcntl.h \
 	/usr/include/features-time64.h \
 	/usr/include/features.h \
-	/usr/include/glm/common.hpp \
-	/usr/include/glm/detail/_fixes.hpp \
-	/usr/include/glm/detail/_vectorize.hpp \
-	/usr/include/glm/detail/compute_common.hpp \
-	/usr/include/glm/detail/compute_vector_decl.hpp \
-	/usr/include/glm/detail/compute_vector_relational.hpp \
-	/usr/include/glm/detail/func_common.inl \
-	/usr/include/glm/detail/func_exponential.inl \
-	/usr/include/glm/detail/func_geometric.inl \
-	/usr/include/glm/detail/func_integer.inl \
-	/usr/include/glm/detail/func_matrix.inl \
-	/usr/include/glm/detail/func_packing.inl \
-	/usr/include/glm/detail/func_trigonometric.inl \
-	/usr/include/glm/detail/func_vector_relational.inl \
-	/usr/include/glm/detail/qualifier.hpp \
-	/usr/include/glm/detail/setup.hpp \
-	/usr/include/glm/detail/type_float.hpp \
-	/usr/include/glm/detail/type_half.hpp \
-	/usr/include/glm/detail/type_half.inl \
-	/usr/include/glm/detail/type_mat2x2.hpp \
-	/usr/include/glm/detail/type_mat2x2.inl \
-	/usr/include/glm/detail/type_mat2x3.hpp \
-	/usr/include/glm/detail/type_mat2x3.inl \
-	/usr/include/glm/detail/type_mat2x4.hpp \
-	/usr/include/glm/detail/type_mat2x4.inl \
-	/usr/include/glm/detail/type_mat3x2.hpp \
-	/usr/include/glm/detail/type_mat3x2.inl \
-	/usr/include/glm/detail/type_mat3x3.hpp \
-	/usr/include/glm/detail/type_mat3x3.inl \
-	/usr/include/glm/detail/type_mat3x4.hpp \
-	/usr/include/glm/detail/type_mat3x4.inl \
-	/usr/include/glm/detail/type_mat4x2.hpp \
-	/usr/include/glm/detail/type_mat4x2.inl \
-	/usr/include/glm/detail/type_mat4x3.hpp \
-	/usr/include/glm/detail/type_mat4x3.inl \
-	/usr/include/glm/detail/type_mat4x4.hpp \
-	/usr/include/glm/detail/type_mat4x4.inl \
-	/usr/include/glm/detail/type_quat.hpp \
-	/usr/include/glm/detail/type_quat.inl \
-	/usr/include/glm/detail/type_vec1.hpp \
-	/usr/include/glm/detail/type_vec1.inl \
-	/usr/include/glm/detail/type_vec2.hpp \
-	/usr/include/glm/detail/type_vec2.inl \
-	/usr/include/glm/detail/type_vec3.hpp \
-	/usr/include/glm/detail/type_vec3.inl \
-	/usr/include/glm/detail/type_vec4.hpp \
-	/usr/include/glm/detail/type_vec4.inl \
-	/usr/include/glm/exponential.hpp \
-	/usr/include/glm/ext/matrix_clip_space.hpp \
-	/usr/include/glm/ext/matrix_clip_space.inl \
-	/usr/include/glm/ext/matrix_double2x2.hpp \
-	/usr/include/glm/ext/matrix_double2x2_precision.hpp \
-	/usr/include/glm/ext/matrix_double2x3.hpp \
-	/usr/include/glm/ext/matrix_double2x3_precision.hpp \
-	/usr/include/glm/ext/matrix_double2x4.hpp \
-	/usr/include/glm/ext/matrix_double2x4_precision.hpp \
-	/usr/include/glm/ext/matrix_double3x2.hpp \
-	/usr/include/glm/ext/matrix_double3x2_precision.hpp \
-	/usr/include/glm/ext/matrix_double3x3.hpp \
-	/usr/include/glm/ext/matrix_double3x3_precision.hpp \
-	/usr/include/glm/ext/matrix_double3x4.hpp \
-	/usr/include/glm/ext/matrix_double3x4_precision.hpp \
-	/usr/include/glm/ext/matrix_double4x2.hpp \
-	/usr/include/glm/ext/matrix_double4x2_precision.hpp \
-	/usr/include/glm/ext/matrix_double4x3.hpp \
-	/usr/include/glm/ext/matrix_double4x3_precision.hpp \
-	/usr/include/glm/ext/matrix_double4x4.hpp \
-	/usr/include/glm/ext/matrix_double4x4_precision.hpp \
-	/usr/include/glm/ext/matrix_float2x2.hpp \
-	/usr/include/glm/ext/matrix_float2x2_precision.hpp \
-	/usr/include/glm/ext/matrix_float2x3.hpp \
-	/usr/include/glm/ext/matrix_float2x3_precision.hpp \
-	/usr/include/glm/ext/matrix_float2x4.hpp \
-	/usr/include/glm/ext/matrix_float2x4_precision.hpp \
-	/usr/include/glm/ext/matrix_float3x2.hpp \
-	/usr/include/glm/ext/matrix_float3x2_precision.hpp \
-	/usr/include/glm/ext/matrix_float3x3.hpp \
-	/usr/include/glm/ext/matrix_float3x3_precision.hpp \
-	/usr/include/glm/ext/matrix_float3x4.hpp \
-	/usr/include/glm/ext/matrix_float3x4_precision.hpp \
-	/usr/include/glm/ext/matrix_float4x2.hpp \
-	/usr/include/glm/ext/matrix_float4x2_precision.hpp \
-	/usr/include/glm/ext/matrix_float4x3.hpp \
-	/usr/include/glm/ext/matrix_float4x3_precision.hpp \
-	/usr/include/glm/ext/matrix_float4x4.hpp \
-	/usr/include/glm/ext/matrix_float4x4_precision.hpp \
-	/usr/include/glm/ext/matrix_projection.hpp \
-	/usr/include/glm/ext/matrix_projection.inl \
-	/usr/include/glm/ext/matrix_transform.hpp \
-	/usr/include/glm/ext/matrix_transform.inl \
-	/usr/include/glm/ext/quaternion_common.hpp \
-	/usr/include/glm/ext/quaternion_common.inl \
-	/usr/include/glm/ext/quaternion_double.hpp \
-	/usr/include/glm/ext/quaternion_double_precision.hpp \
-	/usr/include/glm/ext/quaternion_float.hpp \
-	/usr/include/glm/ext/quaternion_float_precision.hpp \
-	/usr/include/glm/ext/quaternion_geometric.hpp \
-	/usr/include/glm/ext/quaternion_geometric.inl \
-	/usr/include/glm/ext/quaternion_relational.hpp \
-	/usr/include/glm/ext/quaternion_relational.inl \
-	/usr/include/glm/ext/quaternion_transform.hpp \
-	/usr/include/glm/ext/quaternion_transform.inl \
-	/usr/include/glm/ext/quaternion_trigonometric.hpp \
-	/usr/include/glm/ext/quaternion_trigonometric.inl \
-	/usr/include/glm/ext/scalar_constants.hpp \
-	/usr/include/glm/ext/scalar_constants.inl \
-	/usr/include/glm/ext/scalar_int_sized.hpp \
-	/usr/include/glm/ext/scalar_uint_sized.hpp \
-	/usr/include/glm/ext/vector_bool1.hpp \
-	/usr/include/glm/ext/vector_bool1_precision.hpp \
-	/usr/include/glm/ext/vector_bool2.hpp \
-	/usr/include/glm/ext/vector_bool2_precision.hpp \
-	/usr/include/glm/ext/vector_bool3.hpp \
-	/usr/include/glm/ext/vector_bool3_precision.hpp \
-	/usr/include/glm/ext/vector_bool4.hpp \
-	/usr/include/glm/ext/vector_bool4_precision.hpp \
-	/usr/include/glm/ext/vector_double1.hpp \
-	/usr/include/glm/ext/vector_double1_precision.hpp \
-	/usr/include/glm/ext/vector_double2.hpp \
-	/usr/include/glm/ext/vector_double2_precision.hpp \
-	/usr/include/glm/ext/vector_double3.hpp \
-	/usr/include/glm/ext/vector_double3_precision.hpp \
-	/usr/include/glm/ext/vector_double4.hpp \
-	/usr/include/glm/ext/vector_double4_precision.hpp \
-	/usr/include/glm/ext/vector_float1.hpp \
-	/usr/include/glm/ext/vector_float1_precision.hpp \
-	/usr/include/glm/ext/vector_float2.hpp \
-	/usr/include/glm/ext/vector_float2_precision.hpp \
-	/usr/include/glm/ext/vector_float3.hpp \
-	/usr/include/glm/ext/vector_float3_precision.hpp \
-	/usr/include/glm/ext/vector_float4.hpp \
-	/usr/include/glm/ext/vector_float4_precision.hpp \
-	/usr/include/glm/ext/vector_int1.hpp \
-	/usr/include/glm/ext/vector_int1_sized.hpp \
-	/usr/include/glm/ext/vector_int2.hpp \
-	/usr/include/glm/ext/vector_int2_sized.hpp \
-	/usr/include/glm/ext/vector_int3.hpp \
-	/usr/include/glm/ext/vector_int3_sized.hpp \
-	/usr/include/glm/ext/vector_int4.hpp \
-	/usr/include/glm/ext/vector_int4_sized.hpp \
-	/usr/include/glm/ext/vector_relational.hpp \
-	/usr/include/glm/ext/vector_relational.inl \
-	/usr/include/glm/ext/vector_uint1.hpp \
-	/usr/include/glm/ext/vector_uint1_sized.hpp \
-	/usr/include/glm/ext/vector_uint2.hpp \
-	/usr/include/glm/ext/vector_uint2_sized.hpp \
-	/usr/include/glm/ext/vector_uint3.hpp \
-	/usr/include/glm/ext/vector_uint3_sized.hpp \
-	/usr/include/glm/ext/vector_uint4.hpp \
-	/usr/include/glm/ext/vector_uint4_sized.hpp \
-	/usr/include/glm/fwd.hpp \
-	/usr/include/glm/geometric.hpp \
-	/usr/include/glm/glm.hpp \
-	/usr/include/glm/gtc/constants.hpp \
-	/usr/include/glm/gtc/constants.inl \
-	/usr/include/glm/gtc/epsilon.hpp \
-	/usr/include/glm/gtc/epsilon.inl \
-	/usr/include/glm/gtc/matrix_transform.hpp \
-	/usr/include/glm/gtc/matrix_transform.inl \
-	/usr/include/glm/gtc/quaternion.hpp \
-	/usr/include/glm/gtc/quaternion.inl \
-	/usr/include/glm/gtc/type_ptr.hpp \
-	/usr/include/glm/gtc/type_ptr.inl \
-	/usr/include/glm/gtc/vec1.hpp \
-	/usr/include/glm/integer.hpp \
-	/usr/include/glm/mat2x2.hpp \
-	/usr/include/glm/mat2x3.hpp \
-	/usr/include/glm/mat2x4.hpp \
-	/usr/include/glm/mat3x2.hpp \
-	/usr/include/glm/mat3x3.hpp \
-	/usr/include/glm/mat3x4.hpp \
-	/usr/include/glm/mat4x2.hpp \
-	/usr/include/glm/mat4x3.hpp \
-	/usr/include/glm/mat4x4.hpp \
-	/usr/include/glm/matrix.hpp \
-	/usr/include/glm/packing.hpp \
-	/usr/include/glm/simd/platform.h \
-	/usr/include/glm/trigonometric.hpp \
-	/usr/include/glm/vec2.hpp \
-	/usr/include/glm/vec3.hpp \
-	/usr/include/glm/vec4.hpp \
-	/usr/include/glm/vector_relational.hpp \
 	/usr/include/gnu/stubs-64.h \
 	/usr/include/gnu/stubs.h \
 	/usr/include/ifaddrs.h \
@@ -1222,6 +1038,11 @@ AnkiHelper_autogen/timestamp: \
 	/usr/lib/cmake/Qt6Gui/Qt6QTuioTouchPluginTargets-relwithdebinfo.cmake \
 	/usr/lib/cmake/Qt6Gui/Qt6QTuioTouchPluginTargets.cmake \
 	/usr/lib/cmake/Qt6Gui/Qt6QTuioTouchPluginTargetsPrecheck.cmake \
+	/usr/lib/cmake/Qt6Gui/Qt6QVirtualKeyboardPluginAdditionalTargetInfo.cmake \
+	/usr/lib/cmake/Qt6Gui/Qt6QVirtualKeyboardPluginConfig.cmake \
+	/usr/lib/cmake/Qt6Gui/Qt6QVirtualKeyboardPluginTargets-relwithdebinfo.cmake \
+	/usr/lib/cmake/Qt6Gui/Qt6QVirtualKeyboardPluginTargets.cmake \
+	/usr/lib/cmake/Qt6Gui/Qt6QVirtualKeyboardPluginTargetsPrecheck.cmake \
 	/usr/lib/cmake/Qt6Gui/Qt6QVkKhrDisplayIntegrationPluginAdditionalTargetInfo.cmake \
 	/usr/lib/cmake/Qt6Gui/Qt6QVkKhrDisplayIntegrationPluginConfig.cmake \
 	/usr/lib/cmake/Qt6Gui/Qt6QVkKhrDisplayIntegrationPluginTargets-relwithdebinfo.cmake \
@@ -1346,7 +1167,6 @@ AnkiHelper_autogen/timestamp: \
 	/usr/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsTargets.cmake \
 	/usr/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsTargetsPrecheck.cmake \
 	/usr/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsVersionlessTargets.cmake \
-	/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/float.h \
 	/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdarg.h \
 	/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdbool.h \
 	/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stddef.h \
@@ -1376,6 +1196,7 @@ AnkiHelper_autogen/timestamp: \
 	/usr/share/cmake/Modules/GNUInstallDirs.cmake \
 	/usr/share/cmake/Modules/Internal/CMakeCXXLinkerInformation.cmake \
 	/usr/share/cmake/Modules/Internal/CMakeCommonLinkerInformation.cmake \
+	/usr/share/cmake/Modules/Internal/CheckCommon.cmake \
 	/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake \
 	/usr/share/cmake/Modules/Internal/CheckFlagCommonConfig.cmake \
 	/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake \

@@ -62,6 +62,7 @@ std::vector<std::string> split(std::string string, const char splitChar) {
       currentString += ch;
     }
   }
+  result.push_back(currentString);
   return result;
 }
 
