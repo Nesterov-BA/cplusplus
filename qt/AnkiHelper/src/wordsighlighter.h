@@ -9,6 +9,7 @@
 #include <qboxlayout.h>
 #include <qtextedit.h>
 #include <qwidget.h>
+#include <string>
 #include <vector>
 #include "ankiconnect.hpp"
 #include "mecab.h"
@@ -36,5 +37,11 @@ private:
   std::vector<std::string> wordsFound;
   std::vector<int> intervals;
   std::vector<long int> foundIds;
+  int getWordDifficulty(std::string word);
+  std::vector<int> getWordIndex(std::string word);
+
+  std::string highlightText(std::string text);
+private slots:
+  void onTextChanged();
 };
 #endif // RTKWIDGET_H

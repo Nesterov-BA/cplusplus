@@ -1,63 +1,63 @@
 AnkiHelper_autogen/timestamp: \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/AnkiHelper_autogen/moc_predefs.h \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/CMakeFiles/4.4.2/CMakeCXXCompiler.cmake \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/CMakeFiles/4.4.2/CMakeSystem.cmake \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/CMakeLists.txt \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/httplib.h \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/adl_serializer.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/byte_container_with_subtype.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/abi_macros.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/conversions/from_json.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/conversions/to_chars.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/conversions/to_json.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/exceptions.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/hash.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/input/binary_reader.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/input/input_adapters.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/input/json_sax.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/input/lexer.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/input/parser.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/input/position_t.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/iterators/internal_iterator.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/iterators/iter_impl.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/iterators/iteration_proxy.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/iterators/iterator_traits.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/iterators/json_reverse_iterator.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/iterators/primitive_iterator.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/json_custom_base_class.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/json_pointer.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/json_ref.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/macro_scope.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/macro_unscope.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/meta/call_std/begin.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/meta/call_std/end.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/meta/cpp_future.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/meta/detected.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/meta/identity_tag.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/meta/is_sax.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/meta/std_fs.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/meta/type_traits.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/meta/void_t.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/output/binary_writer.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/output/output_adapters.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/output/serializer.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/string_concat.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/string_escape.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/string_utils.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/value_t.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/json.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/json_fwd.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/ordered_map.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/thirdparty/hedley/hedley.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/include/nlohmann/thirdparty/hedley/hedley_undef.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/src/ankiconnect.hpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/src/main.cpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/src/mainwindow.cpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/src/mainwindow.h \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/src/rtkwidget.cpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/src/rtkwidget.h \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/src/wordsighlighter.cpp \
-	/home/boris/HDD/projects/cplusplus/qt/AnkiHelper/src/wordsighlighter.h \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/AnkiHelper_autogen/moc_predefs.h \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/CMakeFiles/4.4.0/CMakeCXXCompiler.cmake \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/CMakeFiles/4.4.0/CMakeSystem.cmake \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/CMakeLists.txt \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/httplib.h \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/adl_serializer.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/byte_container_with_subtype.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/abi_macros.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/conversions/from_json.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/conversions/to_chars.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/conversions/to_json.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/exceptions.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/hash.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/input/binary_reader.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/input/input_adapters.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/input/json_sax.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/input/lexer.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/input/parser.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/input/position_t.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/iterators/internal_iterator.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/iterators/iter_impl.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/iterators/iteration_proxy.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/iterators/iterator_traits.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/iterators/json_reverse_iterator.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/iterators/primitive_iterator.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/json_custom_base_class.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/json_pointer.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/json_ref.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/macro_scope.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/macro_unscope.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/meta/call_std/begin.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/meta/call_std/end.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/meta/cpp_future.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/meta/detected.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/meta/identity_tag.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/meta/is_sax.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/meta/std_fs.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/meta/type_traits.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/meta/void_t.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/output/binary_writer.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/output/output_adapters.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/output/serializer.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/string_concat.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/string_escape.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/string_utils.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/detail/value_t.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/json.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/json_fwd.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/ordered_map.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/thirdparty/hedley/hedley.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/include/nlohmann/thirdparty/hedley/hedley_undef.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/src/ankiconnect.hpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/src/main.cpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/src/mainwindow.cpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/src/mainwindow.h \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/src/rtkwidget.cpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/src/rtkwidget.h \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/src/wordsighlighter.cpp \
+	/home/boris/projects/cplusplus/qt/AnkiHelper/src/wordsighlighter.h \
 	/usr/include/alloca.h \
 	/usr/include/arpa/inet.h \
 	/usr/include/arpa/nameser.h \
@@ -1038,11 +1038,6 @@ AnkiHelper_autogen/timestamp: \
 	/usr/lib/cmake/Qt6Gui/Qt6QTuioTouchPluginTargets-relwithdebinfo.cmake \
 	/usr/lib/cmake/Qt6Gui/Qt6QTuioTouchPluginTargets.cmake \
 	/usr/lib/cmake/Qt6Gui/Qt6QTuioTouchPluginTargetsPrecheck.cmake \
-	/usr/lib/cmake/Qt6Gui/Qt6QVirtualKeyboardPluginAdditionalTargetInfo.cmake \
-	/usr/lib/cmake/Qt6Gui/Qt6QVirtualKeyboardPluginConfig.cmake \
-	/usr/lib/cmake/Qt6Gui/Qt6QVirtualKeyboardPluginTargets-relwithdebinfo.cmake \
-	/usr/lib/cmake/Qt6Gui/Qt6QVirtualKeyboardPluginTargets.cmake \
-	/usr/lib/cmake/Qt6Gui/Qt6QVirtualKeyboardPluginTargetsPrecheck.cmake \
 	/usr/lib/cmake/Qt6Gui/Qt6QVkKhrDisplayIntegrationPluginAdditionalTargetInfo.cmake \
 	/usr/lib/cmake/Qt6Gui/Qt6QVkKhrDisplayIntegrationPluginConfig.cmake \
 	/usr/lib/cmake/Qt6Gui/Qt6QVkKhrDisplayIntegrationPluginTargets-relwithdebinfo.cmake \
@@ -1196,7 +1191,6 @@ AnkiHelper_autogen/timestamp: \
 	/usr/share/cmake/Modules/GNUInstallDirs.cmake \
 	/usr/share/cmake/Modules/Internal/CMakeCXXLinkerInformation.cmake \
 	/usr/share/cmake/Modules/Internal/CMakeCommonLinkerInformation.cmake \
-	/usr/share/cmake/Modules/Internal/CheckCommon.cmake \
 	/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake \
 	/usr/share/cmake/Modules/Internal/CheckFlagCommonConfig.cmake \
 	/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake \

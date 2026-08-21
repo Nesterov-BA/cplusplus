@@ -2,10 +2,6 @@
 #include <string>
 #include <vector>
 
-#include <glm/glm.hpp>
-#include <glm/gtc/matrix_transform.hpp>
-#include <glm/gtc/type_ptr.hpp>
-
 template <typename T>
 std::ostream &operator<<(std::ostream &os, const std::vector<T> &vec) {
   os << "[";
@@ -44,13 +40,18 @@ template <typename T> T min(const std::vector<T> &vec) {
   }
   return res;
 }
-std::ostream &operator<<(std::ostream &os, const glm::vec3 &v) {
-  return os << "(" << v.x << ", " << v.y << ", " << v.z << ")";
+
+template <typename T> float mean(const std::vector<T> &vec) {
+  float mean = 0;
+  for (T element : vec) {
+    mean += element;
+  }
+  if (vec.size() == 0) {
+    return 0;
+  }
+  return mean / vec.size();
 }
 
-std::ostream &operator<<(std::ostream &os, const glm::vec2 &v) {
-  return os << "(" << v.x << ", " << v.y << ")";
-}
 std::vector<std::string> split(std::string string, const char splitChar) {
   std::vector<std::string> result = {};
   std::string currentString = "";
