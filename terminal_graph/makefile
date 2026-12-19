@@ -1,3 +1,5 @@
+Formatted: /tmp/apheleiawgWY8f
+Formatted: /tmp/apheleiaOp4bzT
 # Variables
 CC = g++
 CFLAGS = -Wall -Wextra -O2 -g -pg

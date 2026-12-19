@@ -17,6 +17,7 @@
 
 #include "graphWidget.h"
 #include <string>
+#include <vector>
 
 class MainWindow : public QMainWindow {
   Q_OBJECT
@@ -36,6 +37,7 @@ private:
   graphWidget *paintWidget;
   QSlider *slider;
   float _alpha;
+  std::vector<char> filebytes;
 private slots:
   void onButtonClicked();
   void onSliderMoved(int value);
